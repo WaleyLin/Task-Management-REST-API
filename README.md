@@ -1,4 +1,4 @@
-# 🗂️ TaskAPI — Task Management REST API
+# TaskAPI — Task Management REST API
 
 A task management REST API built with **Python** and **FastAPI**. Create projects, manage tasks, assign users, filter by status and priority — all through a clean, fully-documented API. Comes with auto-generated interactive docs out of the box.
 
